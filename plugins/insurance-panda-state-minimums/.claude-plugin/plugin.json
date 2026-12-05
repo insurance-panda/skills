@@ -16,5 +16,9 @@
     "state minimums",
     "liability limits",
     "open data"
-  ]
+  ],
+  "privacyPolicyUrl": "https://www.insurancepanda.com/privacy/",
+  "termsOfServiceUrl": "https://www.insurancepanda.com/tos/",
+  "supportUrl": "https://www.insurancepanda.com/contact-us/",
+  "documentationUrl": "https://github.com/insurance-panda/skills/tree/main/plugins/insurance-panda-state-minimums#readme"
 }
