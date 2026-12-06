@@ -14,7 +14,7 @@ Public, installable [Agent Skills](https://agentskills.io/specification) maintai
 
 ## Plugin
 
-[`plugins/insurance-panda-state-minimums`](plugins/insurance-panda-state-minimums) packages the state minimums skill together with its 2026 data table (all 50 states and D.C., each row with its official state source) as a plugin for Claude and for ChatGPT and Codex.
+[`plugins/insurance-panda-state-minimums`](plugins/insurance-panda-state-minimums) packages the state minimums skill together with its 2026 data table (all 50 states and D.C., each row with its official state source) as a plugin for Claude.
 
 Install it in Claude Code:
 
