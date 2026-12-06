@@ -10,7 +10,7 @@
       "name": "insurance-panda-state-minimums",
       "source": "./plugins/insurance-panda-state-minimums",
       "description": "Look up the minimum car insurance each US state and Washington, D.C. requires in 2026, with the official state source for every number.",
-      "version": "1.0.0"
+      "version": "1.0.1"
     }
   ]
 }
