@@ -1,11 +1,10 @@
 {
   "name": "insurance-panda-state-minimums",
   "displayName": "Insurance Panda: State Car Insurance Minimums",
-  "version": "1.0.1",
-  "description": "Look up the minimum car insurance each US state and Washington, D.C. requires in 2026, with the official state source for every number.",
+  "version": "1.0.2",
+  "description": "Look up the minimum car insurance each US state and Washington, D.C. requires in 2026, with the official state source named for every number.",
   "author": {
-    "name": "Insurance Panda",
-    "url": "https://www.insurancepanda.com/"
+    "name": "Insurance Panda"
   },
   "homepage": "https://github.com/insurance-panda/skills/tree/main/plugins/insurance-panda-state-minimums",
   "repository": "https://github.com/insurance-panda/skills",
@@ -16,9 +15,5 @@
     "state minimums",
     "liability limits",
     "open data"
-  ],
-  "privacyPolicyUrl": "https://www.insurancepanda.com/privacy/",
-  "termsOfServiceUrl": "https://www.insurancepanda.com/tos/",
-  "supportUrl": "https://www.insurancepanda.com/contact-us/",
-  "documentationUrl": "https://github.com/insurance-panda/skills/tree/main/plugins/insurance-panda-state-minimums#readme"
+  ]
 }
